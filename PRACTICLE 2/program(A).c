@@ -1,9 +1,8 @@
-A. Code for Linear search:-
-#include <stdio.h> // Function for
-Linear Search int linearSearch(int
+//A. Code for Linear search:-
+#include <stdio.h> // Function forLinear Search int linearSearch(int
 arr[], int n, int key)
 { int
-i;
+  i;
 for(i = 0; i < n; i++)
 { if(arr[i] ==
 key)
